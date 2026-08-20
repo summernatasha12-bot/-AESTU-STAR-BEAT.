@@ -1,0 +1,408 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090511;
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  height: 75px;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 10, 30, 0.95);
+  border-bottom: 1px solid #ff65db;
+}
+
+.logo span {
+  display: block;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo small {
+  color: #ff70dc;
+  letter-spacing: 2px;
+}
+
+.player-info {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+
+main {
+  padding-bottom: 100px;
+}
+
+.screen {
+  display: none;
+  padding: 25px 18px;
+  min-height: calc(100vh - 75px);
+}
+
+.screen.active {
+  display: block;
+}
+
+.hero {
+  text-align: center;
+  padding-top: 80px;
+}
+
+.small-title {
+  color: #ff65db;
+  letter-spacing: 4px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  line-height: .9;
+  margin: 15px 0;
+}
+
+.hero h1 strong {
+  color: #ff62d9;
+  text-shadow: 0 0 25px #ff1ec9;
+}
+
+.hero p:last-of-type {
+  color: #aaa;
+  letter-spacing: 2px;
+}
+
+.hero button {
+  margin-top: 40px;
+  padding: 18px 55px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff35c8, #a65cff);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 0 30px rgba(255, 50, 200, .5);
+  border: none;
+}
+
+.featured {
+  margin-top: 80px;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #311133, #171022);
+  border: 1px solid #e84bc6;
+}
+
+.featured span {
+  color: #ff5ad6;
+  font-size: 11px;
+}
+
+.featured h2 {
+  margin-top: 8px;
+}
+
+.section-title {
+  margin: 35px 0 25px;
+  font-size: 30px;
+}
+
+.back {
+  background: none;
+  color: #aaa;
+  font-size: 14px;
+  border: none;
+}
+
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.group-card {
+  background: #171020;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #392443;
+}
+
+.group-card h3,
+.group-card p {
+  padding-left: 13px;
+}
+
+.group-card h3 {
+  margin-top: 12px;
+}
+
+.group-card p {
+  color: #888;
+  font-size: 11px;
+  padding-bottom: 15px;
+}
+
+.group-image {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.ttly {
+  background: linear-gradient(135deg, #ff3ccf, #48165c);
+}
+
+.casslyn {
+  background: linear-gradient(135deg, #63dfff, #2576c9);
+}
+
+.booroodo {
+  background: linear-gradient(135deg, #a44cff, #ff5da8);
+}
+
+.song-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.song-card {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #171020;
+  border-radius: 15px;
+  border: 1px solid #35223f;
+}
+
+.song-cover {
+  width: 65px;
+  height: 65px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff35c8, #681b7a);
+  font-weight: bold;
+}
+
+.song-cover.second {
+  background: linear-gradient(135deg, #55cfff, #2361ad);
+}
+
+.song-info {
+  flex: 1;
+  padding-left: 13px;
+}
+
+.song-info h3 {
+  font-size: 14px;
+}
+
+.song-info p {
+  color: #999;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.play-icon {
+  color: #ff5bd6;
+  padding: 15px;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.game-header button {
+  background: none;
+  color: white;
+  font-size: 25px;
+  border: none;
+}
+
+.game-header h2 {
+  font-size: 15px;
+}
+
+.game-header span {
+  color: #ff5bd6;
+  font-size: 20px;
+}
+
+.game-header div:last-child {
+  text-align: center;
+  font-size: 10px;
+}
+
+.game-header strong {
+  display: block;
+  font-size: 20px;
+}
+
+.rhythm-area {
+  height: 60vh;
+  margin: 20px auto;
+  max-width: 500px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #170d20, #090511);
+  border-left: 1px solid #5d2763;
+  border-right: 1px solid #5d2763;
+}
+
+.lane {
+  flex: 1;
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+
+.hit-line {
+  position: absolute;
+  bottom: 45px;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #ff4bd3;
+  box-shadow: 0 0 20px #ff4bd3;
+}
+
+.judgement {
+  text-align: center;
+  height: 30px;
+  color: #ff72dc;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.controls {
+  display: flex;
+  gap: 5px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.controls button {
+  flex: 1;
+  height: 55px;
+  border-radius: 8px;
+  background: #27172d;
+  color: white;
+  border: 1px solid #70336e;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  height: 280px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg, #35123c, #ff42d0);
+  border: 3px solid #ff65da;
+  box-shadow: 0 0 15px rgba(255, 70, 210, .3);
+}
+
+.card.rarity-s {
+  border-color: #b9ffff;
+  box-shadow: 0 0 20px rgba(100,255,255,.4);
+}
+
+.card.rarity-xr {
+  border-color: white;
+  box-shadow: 0 0 30px #ff65e5;
+  background: linear-gradient(135deg, #ff34cc, #6b38ff, #42e8ff);
+}
+
+.rarity {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 25px;
+  font-weight: 900;
+  z-index: 2;
+  text-shadow: 0 0 8px black;
+}
+
+.card-photo {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  background: rgba(0,0,0,.2);
+}
+
+.card-bottom {
+  height: 60px;
+  padding: 8px;
+  background: rgba(0,0,0,.65);
+}
+
+.card-bottom strong {
+  display: block;
+}
+
+.card-bottom span {
+  font-size: 9px;
+  color: #ddd;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: rgba(12, 7, 18, .97);
+  border-top: 1px solid #402442;
+  display: flex;
+  justify-content: space-around;
+}
+
+nav button {
+  background: none;
+  color: #aaa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 20px;
+  border: none;
+}
+
+nav span {
+  font-size: 9px;
+}
+
+@media (min-width: 700px) {
+  .screen {
+    max-width: 900px;
+    margin: auto;
+  }
+
+  .group-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
