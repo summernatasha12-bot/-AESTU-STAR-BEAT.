@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AESTU: STAR BEAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <span>AESTU</span>
+    <small>STAR BEAT</small>
+  </div>
+
+  <div class="player-info">
+    <span>⭐ LV. 1</span>
+    <span>💎 1,000</span>
+  </div>
+</header>
+
+<main>
+
+<section id="home" class="screen active">
+
+  <div class="hero">
+    <p class="small-title">WELCOME TO</p>
+
+    <h1>
+      AESTU<br>
+      <strong>STAR BEAT</strong>
+    </h1>
+
+    <p>THE OFFICIAL RHYTHM STAGE</p>
+
+    <button onclick="showScreen('groups')">
+      PLAY NOW
+    </button>
+  </div>
+
+  <div class="featured">
+    <span>FEATURED</span>
+    <h2>JESTER'S LUCK</h2>
+    <p>TTLY</p>
+  </div>
+
+</section>
+
+
+<section id="groups" class="screen">
+
+  <button class="back" onclick="showScreen('home')">
+    ← BACK
+  </button>
+
+  <h2 class="section-title">
+    SELECT GROUP
+  </h2>
+
+  <div class="group-grid">
+
+    <div class="group-card" onclick="selectGroup('TTLY')">
+      <div class="group-image ttly">
+        TTLY
+      </div>
+
+      <h3>TTLY</h3>
+      <p>8 MEMBERS</p>
+    </div>
+
+
+    <div class="group-card" onclick="selectGroup('CASSLYN')">
+      <div class="group-image casslyn">
+        CASSLYN
+      </div>
+
+      <h3>CASSLYN</h3>
+      <p>GROUP</p>
+    </div>
+
+
+    <div class="group-card" onclick="selectGroup('BOOROODO')">
+      <div class="group-image booroodo">
+        BOOROODO
+      </div>
+
+      <h3>BOOROODO</h3>
+      <p>GROUP</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="songs" class="screen">
+
+  <button class="back" onclick="showScreen('groups')">
+    ← GROUPS
+  </button>
+
+  <h2 class="section-title" id="selectedGroup">
+    SONGS
+  </h2>
+
+  <div class="song-list">
+
+    <div
+      class="song-card"
+      onclick="startGame('Jester’s Luck')"
+    >
+
+      <div class="song-cover">
+        JL
+      </div>
+
+      <div class="song-info">
+        <h3>JESTER'S LUCK</h3>
+        <p>TTLY • HARD</p>
+      </div>
+
+      <span class="play-icon">
+        ▶
+      </span>
+
+    </div>
+
+
+    <div class="song-card">
+
+      <div class="song-cover second">
+        PF
+      </div>
+
+      <div class="song-info">
+        <h3>PLASTIC FANTASY</h3>
+        <p>TTLY • NORMAL</p>
+      </div>
+
+      <span class="play-icon">
+        ▶
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="game" class="screen">
+
+  <div class="game-header">
+
+    <button onclick="showScreen('songs')">
+      ✕
+    </button>
+
+    <div>
+      <h2 id="playingSong">
+        JESTER'S LUCK
+      </h2>
+
+      <span id="score">
+        000000
+      </span>
+    </div>
+
+    <div>
+      COMBO
+      <strong id="combo">
+        0
+      </strong>
+    </div>
+
+  </div>
+
+
+  <div class="rhythm-area">
+
+    <div class="lane"></div>
+    <div class="lane"></div>
+    <div class="lane"></div>
+    <div class="lane"></div>
+    <div class="lane"></div>
+
+    <div class="hit-line"></div>
+
+  </div>
+
+
+  <div
+    class="judgement"
+    id="judgement"
+  ></div>
+
+
+  <div class="controls">
+
+    <button onclick="hit(0)">1</button>
+    <button onclick="hit(1)">2</button>
+    <button onclick="hit(2)">3</button>
+    <button onclick="hit(3)">4</button>
+    <button onclick="hit(4)">5</button>
+
+  </div>
+
+</section>
+
+
+<section id="cards" class="screen">
+
+  <button
+    class="back"
+    onclick="showScreen('home')"
+  >
+    ← BACK
+  </button>
+
+  <h2 class="section-title">
+    MY CARDS
+  </h2>
+
+
+  <div class="cards-grid">
+
+    <div class="card rarity-r">
+
+      <div class="rarity">
+        R
+      </div>
+
+      <div class="card-photo">
+        CHANTY
+      </div>
+
+      <div class="card-bottom">
+        <strong>CHANTY</strong>
+        <span>JESTER'S LUCK</span>
+      </div>
+
+    </div>
+
+
+    <div class="card rarity-s">
+
+      <div class="rarity">
+        S
+      </div>
+
+      <div class="card-photo">
+        MONI
+      </div>
+
+      <div class="card-bottom">
+        <strong>MONI</strong>
+        <span>JESTER'S LUCK</span>
+      </div>
+
+    </div>
+
+
+    <div class="card rarity-xr">
+
+      <div class="rarity">
+        XR
+      </div>
+
+      <div class="card-photo">
+        RAE
+      </div>
+
+      <div class="card-bottom">
+        <strong>RAE</strong>
+        <span>JESTER'S LUCK</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<nav>
+
+  <button onclick="showScreen('home')">
+    🏠
+    <span>HOME</span>
+  </button>
+
+  <button onclick="showScreen('groups')">
+    🎵
+    <span>PLAY</span>
+  </button>
+
+  <button onclick="showScreen('cards')">
+    🃏
+    <span>CARDS</span>
+  </button>
+
+</nav>
+
+
+<script src="game.js"></script>
+
+</body>
+</html>
